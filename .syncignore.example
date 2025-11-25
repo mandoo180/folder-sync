@@ -1,0 +1,63 @@
+# .syncignore - Example file for folder-sync daemon
+#
+# This file defines patterns for files and directories to exclude from sync.
+# Place this file as .syncignore in your WATCH_DIR.
+#
+# Format:
+#   - One pattern per line (glob-style like rsync --exclude)
+#   - Lines starting with # are comments
+#   - Empty lines are ignored
+#
+# Default patterns (always applied even without this file):
+#   .git/
+#   *.swp
+#   *~
+#   .DS_Store
+#   node_modules/
+
+# Build artifacts
+*.o
+*.pyc
+*.pyo
+__pycache__/
+build/
+dist/
+*.egg-info/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Logs
+*.log
+
+# OS specific
+Thumbs.db
+desktop.ini
+
+# Large media files (optional - uncomment if needed)
+# *.mp4
+# *.mov
+# *.avi
+# *.mkv
+
+# Local environment files
+.env
+.env.local
+*.key
+*.pem
+
+# Test and coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/

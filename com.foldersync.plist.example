@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.foldersync</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/absolute/script/path/folder-sync/folder-sync.sh</string>
+    </array>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>WATCH_DIR</key>
+        <string>/absolute/local/path</string>
+        <key>REMOTE_HOST</key>
+        <string>user@host</string>
+        <key>REMOTE_PATH</key>
+        <string>/absolute/remote/path</string>
+        <key>SSH_PORT</key>
+        <string>22</string>
+        <key>PIDFILE</key>
+        <string>/tmp/folder-sync.pid</string>
+        <key>LOGFILE</key>
+        <string>/tmp/folder-sync.log</string>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/folder-sync-stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/folder-sync-stderr.log</string>
+
+    <key>WorkingDirectory</key>
+    <string>/absolute/working/directory</string>
+</dict>
+</plist>

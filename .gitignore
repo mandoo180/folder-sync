@@ -1,0 +1,18 @@
+# User-specific configuration files
+com.foldersync.plist
+folder-sync.service
+
+# Sync ignore patterns (user-specific)
+.syncignore
+
+# Log files
+*.log
+
+# Temporary files
+*.pid
+*.tmp
+/tmp/
+
+# OS files
+.DS_Store
+Thumbs.db

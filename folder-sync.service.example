@@ -1,0 +1,30 @@
+[Unit]
+Description=Folder Sync Daemon
+After=network.target
+
+[Service]
+Type=simple
+User=%u
+WorkingDirectory=%h/org-roam
+
+# Configuration - modify these as needed
+Environment="WATCH_DIR=%h/org-roam"
+Environment="REMOTE_HOST=user@server"
+Environment="REMOTE_PATH=/path/on/server"
+Environment="SSH_PORT=22"
+Environment="PIDFILE=/tmp/folder-sync.pid"
+Environment="LOGFILE=/tmp/folder-sync.log"
+
+ExecStart=%h/org-roam/folder-sync.sh
+
+# Restart on failure
+Restart=on-failure
+RestartSec=10
+
+# Graceful shutdown
+KillMode=mixed
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target
